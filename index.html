@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Vijaya Lakshmi Katroth, B.Tech student in Computer Science and Data Science.">
+  <title>Vijaya Lakshmi Katroth | Portfolio</title>
+  <style>
+    :root {
+      --navy: #142b45;
+      --blue: #245b83;
+      --teal: #2a8a86;
+      --ink: #1d2935;
+      --muted: #647383;
+      --paper: #f5f8fb;
+      --white: #ffffff;
+      --line: #e2e9ef;
+      --shadow: 0 14px 40px rgba(20, 43, 69, .08);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; font-family: Inter, "Segoe UI", Arial, sans-serif;
+      color: var(--ink); background: var(--paper); line-height: 1.65;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: auto; }
+    header {
+      background: linear-gradient(125deg, #122b46 0%, #1e5575 68%, #287d80 100%);
+      color: white; padding: 22px 0 76px;
+    }
+    nav { display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.4px; font-size:1rem; }
+    nav ul { display:flex; list-style:none; gap:22px; padding:0; margin:0; flex-wrap:wrap; }
+    nav a { text-decoration:none; color:#eaf3f8; font-size:.9rem; }
+    nav a:hover { color:white; text-decoration:underline; }
+    .hero { padding:78px 0 0; max-width:760px; }
+    .eyebrow { color:#bce7e1; font-weight:700; text-transform:uppercase; letter-spacing:2px; font-size:.76rem; }
+    h1 { font-size:clamp(2.5rem, 7vw, 4.6rem); line-height:1.05; margin:12px 0 14px; letter-spacing:-1.8px; }
+    .hero p { color:#e5eff5; font-size:1.1rem; max-width:650px; margin:0 0 26px; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; }
+    .btn { display:inline-block; padding:11px 18px; border-radius:9px; text-decoration:none; font-weight:700; font-size:.92rem; }
+    .btn-light { background:white; color:var(--navy); }
+    .btn-outline { border:1px solid rgba(255,255,255,.65); color:white; }
+    main { margin-top:-38px; padding-bottom:60px; }
+    .intro-card {
+      background:white; border:1px solid var(--line); border-radius:18px;
+      box-shadow:var(--shadow); padding:22px 26px; display:grid;
+      grid-template-columns:repeat(3,1fr); gap:18px;
+    }
+    .stat strong { display:block; color:var(--navy); font-size:1.05rem; }
+    .stat span { color:var(--muted); font-size:.84rem; }
+    section { padding-top:56px; }
+    .section-kicker { color:var(--teal); font-size:.75rem; font-weight:800; letter-spacing:1.8px; text-transform:uppercase; }
+    h2 { margin:5px 0 18px; color:var(--navy); font-size:clamp(1.7rem, 4vw, 2.25rem); letter-spacing:-.5px; }
+    .about { max-width:850px; color:#465665; font-size:1.02rem; }
+    .grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:16px; }
+    .card {
+      background:white; border:1px solid var(--line); border-radius:14px;
+      padding:20px; box-shadow:0 5px 18px rgba(20,43,69,.035);
+    }
+    .card h3 { color:var(--navy); margin:0 0 8px; font-size:1.08rem; }
+    .card p { color:#596978; margin:0; font-size:.94rem; }
+    .skills { display:flex; flex-wrap:wrap; gap:10px; }
+    .chip { background:#e8f1f5; color:#214b68; border:1px solid #d8e7ed; border-radius:999px; padding:8px 13px; font-weight:650; font-size:.88rem; }
+    .education { border-left:3px solid var(--teal); padding:2px 0 2px 18px; }
+    .education h3 { margin:0 0 5px; color:var(--navy); }
+    .education p { margin:3px 0; color:#596978; }
+    .contact {
+      background:var(--navy); color:white; padding:28px; border-radius:18px;
+      display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap;
+    }
+    .contact h2 { color:white; margin:0 0 6px; }
+    .contact p { color:#dce8ef; margin:0; }
+    .contact a { color:white; font-weight:700; text-decoration:none; }
+    footer { text-align:center; color:#788694; padding:24px 0 34px; font-size:.85rem; }
+    @media (max-width:700px) {
+      nav { align-items:flex-start; flex-direction:column; }
+      nav ul { gap:12px 17px; }
+      .hero { padding-top:55px; }
+      .intro-card { grid-template-columns:1fr; gap:12px; }
+      .grid { grid-template-columns:1fr; }
+      section { padding-top:42px; }
+    }
+  </style>
+</head>
+<body>
+  <header id="home">
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <div class="brand">Vijaya Lakshmi Katroth</div>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="hero">
+        <div class="eyebrow">Computer Science &amp; Data Science Student</div>
+        <h1>Hi, I'm Vijaya Lakshmi.</h1>
+        <p>
+          I am an aspiring Data Analyst interested in programming, data analysis
+          and building practical technology solutions. I am currently pursuing
+          my B.Tech and continuously developing my technical skills.
+        </p>
+        <div class="actions">
+          <a class="btn btn-light" href="#projects">Explore My Projects</a>
+          <a class="btn btn-outline" href="mailto:vijjunanna7@gmail.com">Contact Me</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="intro-card" aria-label="Profile highlights">
+      <div class="stat"><strong>2024–2028</strong><span>B.Tech study period</span></div>
+      <div class="stat"><strong>7.99</strong><span>Current CGPA</span></div>
+      <div class="stat"><strong>Data Analyst</strong><span>Career interest</span></div>
+    </div>
+
+    <section id="about">
+      <div class="section-kicker">About me</div>
+      <h2>A little about my journey</h2>
+      <p class="about">
+        I am a B.Tech student specializing in Computer Science and Engineering
+        (Data Science) at Rajeev Gandhi Memorial College of Engineering and
+        Technology. I have foundational knowledge of Python, C, Java and MySQL,
+        along with familiarity with Full Stack Development and basic Algorithms
+        and Data Structures. I enjoy learning how technology can help address
+        real-world challenges. My current goal is to build practical experience
+        and strengthen my analytical skills for an entry-level Data Analyst role.
+      </p>
+    </section>
+
+    <section id="skills">
+      <div class="section-kicker">What I work with</div>
+      <h2>Technical skills</h2>
+      <div class="skills">
+        <span class="chip">Python</span>
+        <span class="chip">C</span>
+        <span class="chip">Java</span>
+        <span class="chip">MySQL</span>
+        <span class="chip">Full Stack Development</span>
+        <span class="chip">Basic Algorithms &amp; Data Structures</span>
+        <span class="chip">Data Analysis – Career Interest</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-kicker">Academic work</div>
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Simple Password Health Checker</h3>
+          <p>
+            An academic project focused on checking password strength and
+            identifying weak passwords to encourage safer password practices.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Intelligent Crop Irrigation System</h3>
+          <p>
+            An academic project focused on intelligent irrigation management,
+            with the aim of supporting efficient water usage in agriculture.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Disaster Relief Resource Allocation Management</h3>
+          <p>
+            An academic project focused on organizing and allocating resources
+            during disaster relief situations to support effective distribution.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="section-kicker">My academic background</div>
+      <h2>Education</h2>
+      <div class="card education">
+        <h3>Bachelor of Technology (B.Tech)</h3>
+        <p><strong>Computer Science and Engineering – Data Science</strong></p>
+        <p>Rajeev Gandhi Memorial College of Engineering and Technology</p>
+        <p>2024–2028 &nbsp; | &nbsp; Current CGPA: 7.99</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact">
+        <div>
+          <div class="section-kicker" style="color:#a8ded8">Get in touch</div>
+          <h2>Let's connect.</h2>
+          <p>Open to learning opportunities, internships and entry-level roles.</p>
+        </div>
+        <div>
+          <p><a href="mailto:vijjunanna7@gmail.com">vijjunanna7@gmail.com</a></p>
+          <p><a href="tel:+919705407738">+91 9705407738</a></p>
+          <p><a href="https://github.com/vijayalakshmi2112" target="_blank" rel="noopener">GitHub Profile ↗</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Vijaya Lakshmi Katroth · Personal Portfolio
+  </footer>
+</body>
+</html>
